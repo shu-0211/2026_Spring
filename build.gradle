@@ -18,9 +18,14 @@ repositories {
 }
 
 dependencies {
+	// 의존성 ( dependencies ) { } 안에 프로젝트내 추가할 라이브러리 코드 -> 자동등록
+	// Spring
 	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
 	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+	// 2. JDBC
+	implementation 'org.springframework.boot:spring-boot-starter'
+	runtimeOnly 'com.mysql:mysql-connector-j'
 }
 
 tasks.named('test') {
