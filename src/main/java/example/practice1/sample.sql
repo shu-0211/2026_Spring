@@ -1,0 +1,18 @@
+-- Active: 1785826994588@@127.0.0.1@3306@mydb08266
+DROP DATABASE IF EXISTS mydb08266;
+CREATE DATABASE mydb08266;
+USE mydb08266;
+
+CREATE TABLE waiting( 
+    no INT AUTO_INCREMENT,
+    phone VARCHAR(255),
+    people INT,
+    CONSTRAINT PRIMARY KEY(no)
+);
+
+-- 샘플 데이터 3개
+INSERT INTO waiting(phone, people) VALUES
+('010 1234 5678', 2),
+('010 1234 4678', 3),
+('010 1234 5658', 4);
+
