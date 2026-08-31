@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><!-- 스프링서버 실행 후: http://127.0.0.1:8080/day02/index.html -->
+    <h3> 대기명단 작성 페이지 </h3>
+    <div> <!-- 레이아웃(구역)-->
+        연락처 : <input type="text" class="phone" /> <br/> 
+            <!-- input입력상자, br줄바꿈 , class:마크업의식별자(복수) , id:마크업의식별자(단일) -->
+        인원수(명) : <input type="text" class="people" /> <br/>
+        <button onclick="waitingSave()"> 등록 </button> 
+            <!-- button클릭상자 , onclick="JS함수()"  : 해당 마크업을 클릭시 JS함수 발동  -->
+    </div>
+    <div>
+        <table border="1"> <!-- 테이블 -->
+            <thead> <!-- 제목구역 -->
+                <tr> <!-- 행 -->
+                    <th> 대기번호 </th> <th> 연락처 </th> <th> 인원수 </th> <th> 메뉴 </th> <!-- 제목셀 -->
+                </tr>
+            </thead>
+            <tbody class="waitingList"> <!-- 본문구역-->
+                <tr>
+                    <td> 1 </td> <td> 010-1234-5678 </td>  <td> 10 </td> 
+                    <td> <button>수정</button> <button>삭제</button> </td> <!-- 데이터셀(한칸)-->
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index2.js"></script>
+</body>
+</html>
