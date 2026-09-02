@@ -1,4 +1,4 @@
-package example.practice1;
+package example.SpringPr.practice1;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

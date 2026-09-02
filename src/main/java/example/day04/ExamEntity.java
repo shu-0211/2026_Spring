@@ -12,7 +12,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity    // 엔티티 객체(빈) 등록
-@Table  (name = "exam")  // 매핑할 (DB)테이블의 이름 정의 
+@Table  (name = "exam")  // 매핑할 (DB)테이블의 이름 정의 , 생략시 클래스명 등록됨
 // 생략시 클래스명 자동 매핑
 @Data@AllArgsConstructor@NoArgsConstructor@Builder  // 롬복
 public class ExamEntity {
