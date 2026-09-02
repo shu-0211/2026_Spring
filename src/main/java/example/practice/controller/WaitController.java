@@ -1,12 +1,13 @@
-package example.practice1.controller;
+package example.practice.controller;
 
 
 import java.util.ArrayList;
 
 import org.springframework.web.bind.annotation.RestController;
 
-import example.practice1.model.dao.WaitDao;
-import example.practice1.model.dto.WaitDto;
+import example.practice.model.dao.WaitDao;
+import example.practice.model.dto.WaitDto;
+
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.DeleteMapping;

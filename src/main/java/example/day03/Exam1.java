@@ -50,10 +50,10 @@ class TestClass{
 }
 
 
-class SuperClass{ void method1(){} }
+class SuperClass{ void method1(){ System.out.println("메소드 1 실행됨"); } }
 class SubClass extends SuperClass{
     @Override           // 어노테이션 : (재정의)컴파일 / 실행중 해당 메소드 사용하는 방법 명시
-    void method1(){super.method1();}
+    void method1(){super.method1( );}
 
 
     @Deprecated     // [2] 더이상 사용을 권장하지 않음.

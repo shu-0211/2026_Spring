@@ -1,4 +1,4 @@
-package example.practice1.model.dto;
+package example.practice.model.dto;
 
 public class WaitDto {
     private int no;

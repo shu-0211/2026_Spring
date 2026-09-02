@@ -1,13 +1,11 @@
-package example.practice1.model.dao;
+package example.practice.model.dao;
 
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 
-// import com.mysql.cj.protocol.a.SqlDateValueEncoder;
-
-import example.practice1.model.dto.WaitDto;
+import example.practice.model.dto.WaitDto;
 
 public class WaitDao extends BaseDao{
     private WaitDao(){}

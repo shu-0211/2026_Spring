@@ -76,7 +76,7 @@ public class RestController2 {
     }   
 
     // 6. 
-    @GetMapping("/task10/{name}/{age}")
+    @GetMapping("/task10/{name}/{age}")  // /task10/{유재석}/{10}
     public int task10( @PathVariable(name="name")String name , 
                         @PathVariable (name ="age")int age ){
         System.out.println(name); System.out.println(age);

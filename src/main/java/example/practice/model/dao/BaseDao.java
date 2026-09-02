@@ -1,4 +1,4 @@
-package example.practice1.model.dao;
+package example.practice.model.dao;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
