@@ -24,8 +24,10 @@ import org.springframework.web.bind.annotation.PutMapping;
 @RestController
 public class BoardController {
 
+    
     private final BoardService boardService;
     
+
     // [1] 게시물 등록
     @PostMapping("")
     public boolean testWrite(@RequestBody BoardEntity entity) {

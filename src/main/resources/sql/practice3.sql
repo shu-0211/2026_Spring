@@ -1,0 +1,1 @@
+insert into movie(title, director, releasedate, rating, create_date, update_date) values('기생충','봉준호','2019-05-30',8.6,now(),now()),('인터스텔라','크리스토퍼 놀란','2014-11-06',9.1,now(),now()),('어벤져스: 엔드게임','안소니 루소','2019-04-24',8.9,now(),now()),('범죄도시','강윤성','2017-10-03',8.3,now(),now()),('서울의 봄','김성수','2023-11-22',9.0,now(),now());
