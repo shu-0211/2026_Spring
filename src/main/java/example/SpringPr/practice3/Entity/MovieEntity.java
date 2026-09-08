@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 
 @Entity
 @Table(name="movie")
-@Data @AllArgsConstructor @NoArgsConstructor @Builder
+@AllArgsConstructor @NoArgsConstructor @Builder @Data 
 public class MovieEntity extends BaseTime{
     @Id
     @GeneratedValue(strategy =  GenerationType.IDENTITY)
