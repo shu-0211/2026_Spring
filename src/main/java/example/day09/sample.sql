@@ -1,0 +1,3 @@
+DROP DATABASE IF EXISTS mydb0923;
+create DATABASE mydb0923;
+use mydb0923;
