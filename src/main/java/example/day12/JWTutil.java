@@ -27,15 +27,26 @@ public class JWTutil {
     public void init(){
         this.secretKey = Keys.hmacShaKeyFor(key.getBytes(StandardCharsets.UTF_8));
     }
-
     // hmacsha 알고리즘  :  단방향 , 대칭키 (바이트로 변환 하여 설정)
 
-    // [1] JWT 토큰 생성 메소드 
-    public String createToken(Long mno){
+    // [3] JWT REfresh 토큰 생성 메서드
+    public String createRefreshToken (Long mno){
+        return Jwts.builder()                               // 토큰 생성시작
+                .claim("type", "REFRESH")       
+                .subject(mno + "")
+                .issuedAt(new Date())
+                .expiration(new Date( new Date().getTime() + 1000L * 60 * 60 * 24 * 7 ))    // 엑세스 토큰 보다 만료기간 길게 
+                .signWith(secretKey)
+                .compact();                                 //  생성된 토큰 문자열 반환
+    }
+
+    // [1] JWT ACCESS 토큰 생성 메소드 
+    public String createAccessToken(Long mno){
         String jwt = Jwts.builder()   //토큰생성시작
+                .claim("type", "ACCESS")
                 .subject(mno+"")   // ( 주로 식별번호 , 권한 )
                 .issuedAt(new Date()) // 새성시간 , new Date() 현재시간
-                .expiration(new Date(new Date().getTime() * 60 * 60))   // 토큰 만료 시간 
+                .expiration(new Date(new Date().getTime() + 1000L * 60 * 30))   // 토큰 만료 30분시간 
                 // new Date() 현재시간 , new Date().getTime() 현재시간초 , *60(1분) *60(1분)
                 .signWith(secretKey)    // 비밀키로 전자서명
                 .compact();     // 토믄 생성 끝 , 토큰 정보 문자열로 반환 
@@ -56,5 +67,7 @@ public class JWTutil {
             System.out.println(mno);
             return  mno;        // 토큰 검증이 성공이면 회원번호 반환 
         }catch(Exception e){ return null; }   // 
-    }
+    } // end 
+
+    // 
 }

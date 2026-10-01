@@ -56,8 +56,9 @@ public class RedisController {
 
 
     //******************************************** */
+    // [1] 삽입
     private final ObjectMapper objectMapper = new ObjectMapper();
-    @PostMapping("/member")
+    @PostMapping("/member") //  { "mno" : "1" , "mid" : "qwe" , "mpwd" : "1234", "mname" :"유재석","role":"user"}
     public boolean save(@RequestBody MemberDto memberDto) throws JsonProcessingException {
         // 1. 중복 없는 key 구성 ( 예] 도메인명 : 식별키 )
         String key = "member:"+memberDto.getMno();  // 예 ] member:3
@@ -72,6 +73,7 @@ public class RedisController {
 
 
     // [2] 전체 조회 
+    @GetMapping("/member")
     public List<MemberDto> findAll() throws JsonMappingException, JsonProcessingException{
         // 1. 특정 패턴의 key  조회 , member:* , member로 시작하는 모든 키 조회 
         Set<String> keys  = stringRedisTemplate.keys("member:*");
@@ -90,6 +92,7 @@ public class RedisController {
         }
         return list;
     } // 전체조회 end 
+    
 
     // [3] 개별조회   // http://localhost:8080/api/redis/member/find?mno=1
     @GetMapping("/member/find")
