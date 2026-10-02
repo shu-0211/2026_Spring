@@ -110,8 +110,8 @@ public class MemberController {
         System.out.println("cookie2 = " + cookie2);
 
         return result;
-
-
+        
+        
     }
 
     // [3] 내정보조회 + 세션 (이미 로그인된 회원이 내정보 요청 )
