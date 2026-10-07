@@ -157,7 +157,7 @@ public class MemberController {
         return true;
     }
 
-    // [5] access 토큰 말료 될때 RefreshToken
+    // [5] access 토큰 만료 될때 RefreshToken
     @PostMapping("/reissue")
     public MemberDto reissue(
         @CookieValue (value = "refreshToken" , required = false)String refreshToken,

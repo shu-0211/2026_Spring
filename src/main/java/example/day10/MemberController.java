@@ -56,7 +56,7 @@ public class MemberController {
         return memberService.signup(memberDto);
     }
 
-    // [2] 로그인 + 세션(인증 성공시 성공한 회원정보 저장 / 왜? 로긍니 성공한 회원이 글쓰기/제품등록 등등 FK 용도)
+    // [2] 로그인 + 세션(인증 성공시 성공한 회원정보 저장 / 왜? 로그인 성공한 회원이 글쓰기/제품등록 등등 FK 용도)
     @PostMapping("/login")
     public MemberDto login(@RequestBody MemberDto memberDto, HttpSession session) {
         MemberDto result = memberService.login(memberDto);
