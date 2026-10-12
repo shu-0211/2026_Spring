@@ -1,0 +1,3 @@
+
+ 	
+create DATABASE mydb1012;

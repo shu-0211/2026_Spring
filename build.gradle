@@ -25,7 +25,7 @@ dependencies {
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
 	// 2. JDBC
-	implementation 'org.springframework.boot:spring-boot-starter'
+	// implementation 'org.springframework.boot:spring-boot-starter'
 	runtimeOnly 'com.mysql:mysql-connector-j'
 
 	// 3. 롬복
@@ -67,6 +67,9 @@ dependencies {
 
 	// 10. Redis 
 	implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+
+	// 11. Redis 
+	implementation 'org.springframework.boot:spring-boot-starter-websocket'
 
 
 }
